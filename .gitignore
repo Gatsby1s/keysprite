@@ -1,0 +1,12 @@
+.DS_Store
+DerivedData/
+.build/
+.swiftpm/
+Package.resolved
+xcuserdata/
+*.xcuserstate
+*.swp
+*.swo
+target/
+Cargo.lock
+dist/
