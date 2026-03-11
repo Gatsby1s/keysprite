@@ -6,6 +6,8 @@
 [![macOS](https://img.shields.io/badge/macOS-13.0+-blue.svg)](https://www.apple.com/macos/)
 [![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
 
+English | [简体中文](README.zh-CN.md)
+
 ## Why KeySprite?
 
 Tired of repetitive tasks on macOS? KeySprite is an open-source automation tool that lets you:
